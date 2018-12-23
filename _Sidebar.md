@@ -1,4 +1,4 @@
-# フロントエンド
+# [フロントエンド](https://github.com/maho-ya/ec/wiki/index)
 ユーザー  
 カート  
 # [管理コンソール](https://github.com/maho-ya/ec/wiki/admin)
