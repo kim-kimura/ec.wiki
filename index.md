@@ -4,7 +4,7 @@
 
 ## 画面プロトタイプ
 以下の画面を参考に作成すること。  
-[画面プロトタイプ](https://xd.adobe.com/view/8221f6c1-8c91-425a-5807-92eef1e57921-f410/?hints=off)  
+[画面プロトタイプ](https://xd.adobe.com/view/d687c39a-22be-4ea5-602e-b42616449c4c-a0b6/?hints=off)  
 （AdobeXDで作成）
 
 ## 機能一覧
