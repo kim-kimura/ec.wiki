@@ -4,5 +4,6 @@
 カート  
 # [管理コンソール](https://github.com/maho-ya/ec/wiki/admin)
 サインイン  
-ダッシュボード  
+ダッシュボード
+[管理ユーザー](https://github.com/maho-ya/ec/wiki/admin-admin-user)
 [商品](https://github.com/maho-ya/ec/wiki/admin-items)
