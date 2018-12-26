@@ -1,4 +1,5 @@
 # [Home](https://github.com/maho-ya/ec/wiki)
+[クラス図](https://github.com/maho-ya/ec/wiki/ClassDiagram)
 # [フロントエンド](https://github.com/maho-ya/ec/wiki/index)
 ユーザー  
 カート  
